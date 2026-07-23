@@ -24,7 +24,7 @@ services:
       DB_PORT: "5432"
       DB_NAME: samarth
       DB_USER: samarth
-      DB_PASS: samarth
+      DB_PASSWORD: samarth
     ports:
       - "8000:8000"
     depends_on:
