@@ -41,7 +41,7 @@ source .venv/bin/activate          # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 
 # Set individual connection vars (or a full DATABASE_URL) then start:
-export DB_HOST=localhost DB_PORT=5432 DB_NAME=samarth DB_USER=samarth DB_PASS=samarth
+export DB_HOST=localhost DB_PORT=5432 DB_NAME=samarth DB_USER=samarth DB_PASSWORD=samarth
 uvicorn app.main:app --reload --port 8000
 
 # Seed data
